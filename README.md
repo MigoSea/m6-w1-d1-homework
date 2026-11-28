@@ -1,7 +1,7 @@
 # Module 6 Week 1 Day 1 Homework — React - Node - MongoDB (Task 1 & Task 2A)
 
-**Student Name:** Migo Sea  
-**Student GitHub:** [https://github.com/MigoSea](https://github.com/MigoSea)  
+**Name:** Migo Sea  
+**GitHub:** [https://github.com/MigoSea](https://github.com/MigoSea)  
 **Repository:** [m6-w1-d1-homework](https://github.com/MigoSea/m6-w1-d1-homework)  
 **Course:** Full Stack Web Development (WEB503 / WEB803) — Westcliff University  
 **Professor:** Dr. Wissam Ahmed / Rich Loke  
